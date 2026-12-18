@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Downloaded, local files and claude outputs
+Claude outputs/
+EU_data/
+data_out/
+notebooks/SKN_knn_local.ipynb
+*.csv
+*.txt
+*.zip
+eda*.ipynb
+.DS_Store
+prep_goiener.py
